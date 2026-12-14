@@ -14,14 +14,15 @@ It detects when a patient leaves the bed, tracks movement at the door, monitors 
 
 **One press of the emergency button, and the dashboard alerts instantly.**
 
-▶️ [Watch the demo video](demo-video.mp4)
+https://github.com/user-attachments/assets/a582cd60-90a6-4c78-ac32-2e98b2589535
+
 
 ---
 
 ## 🚨 The Problem
 
-A patient falls out of bed at 3 AM, and nobody notices.
 
+A patient falls out of bed at 3 AM, and nobody notices.
 In hospitals, care homes, and homes with elderly people, caregivers can't watch every patient every minute. This system watches for them, around the clock.
 
 ---
